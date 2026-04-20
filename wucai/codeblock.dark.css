@@ -1,0 +1,29 @@
+/* WuCai Dark - Code Syntax Highlighting (Cool gray base, soft contrast) */
+
+.cm-s-inner           { color: #DDE4ED; }
+.cm-s-inner .cm-keyword   { color: #A7BCD7; font-weight: bold; }
+.cm-s-inner .cm-atom      { color: #CDB08A; }
+.cm-s-inner .cm-number    { color: #CDB08A; }
+.cm-s-inner .cm-def       { color: #B7CBE3; }
+.cm-s-inner .cm-variable  { color: #DDE4ED; }
+.cm-s-inner .cm-variable-2 { color: #AFC1D8; }
+.cm-s-inner .cm-variable-3,
+.cm-s-inner .cm-type       { color: #9FC0AC; }
+.cm-s-inner .cm-property   { color: #C2B0A5; }
+.cm-s-inner .cm-operator   { color: #C1CBD6; }
+.cm-s-inner .cm-comment    { color: #8794A6; font-style: italic; }
+.cm-s-inner .cm-string     { color: #AAC4A0; }
+.cm-s-inner .cm-string-2   { color: #97B9A8; }
+.cm-s-inner .cm-meta       { color: #C6B297; }
+.cm-s-inner .cm-qualifier  { color: #B7ACC7; }
+.cm-s-inner .cm-builtin    { color: #9EC2B9; }
+.cm-s-inner .cm-bracket    { color: #9AA8B8; }
+.cm-s-inner .cm-tag        { color: #D89B9B; }
+.cm-s-inner .cm-attribute  { color: #C5BAD2; }
+.cm-s-inner .cm-header     { color: #EEF3F8; font-weight: bold; }
+.cm-s-inner .cm-quote      { color: #AAC4A0; font-style: italic; }
+.cm-s-inner .cm-hr         { color: #758395; }
+.cm-s-inner .cm-link       { color: #B8C5D3; text-decoration: underline; }
+.cm-s-inner .cm-error      { color: #E27E84; }
+.cm-s-inner .CodeMirror-matchingbracket { color: #F3F7FC !important; text-decoration: underline; }
+.cm-s-inner .CodeMirror-selectedtext { background: rgba(144,160,179,0.2); }

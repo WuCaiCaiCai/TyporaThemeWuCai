@@ -1,0 +1,43 @@
+/* WuCai Dark - Mermaid Diagram (Gray Palette) */
+
+#write .md-diagram-panel { color: #C8C8CC; }
+#write .md-diagram-panel svg { background: transparent; }
+
+#write .md-diagram-panel .node rect,
+#write .md-diagram-panel .node circle,
+#write .md-diagram-panel .node ellipse,
+#write .md-diagram-panel .node polygon,
+#write .md-diagram-panel .node path {
+  fill: #2A2A2C; stroke: #666; stroke-width: 1.5px;
+}
+#write .md-diagram-panel .node .label,
+#write .md-diagram-panel .node .label foreignObject { color: #CCC; }
+
+#write .md-diagram-panel .edgePath .path { stroke: #888; stroke-width: 1.5px; }
+#write .md-diagram-panel .edgeLabel { background-color: #222224; color: #AAA; }
+#write .md-diagram-panel .arrowheadPath { fill: #888; }
+
+#write .md-diagram-panel .cluster rect { fill: rgba(255,255,255,0.03); stroke: #555; }
+#write .md-diagram-panel .cluster text { fill: #AAA; }
+
+#write .md-diagram-panel .actor { fill: #2A2A2C; stroke: #666; }
+#write .md-diagram-panel text.actor { fill: #CCC; }
+#write .md-diagram-panel .messageLine0,
+#write .md-diagram-panel .messageLine1 { stroke: #888; }
+#write .md-diagram-panel .messageText { fill: #CCC; }
+#write .md-diagram-panel .loopText,
+#write .md-diagram-panel .noteText { fill: #CCC; }
+#write .md-diagram-panel .loopLine { stroke: #555; }
+#write .md-diagram-panel .note { fill: #2A2A2C; stroke: #555; }
+#write .md-diagram-panel .activation0,
+#write .md-diagram-panel .activation1,
+#write .md-diagram-panel .activation2 { fill: rgba(255,255,255,0.05); stroke: #666; }
+
+#write .md-diagram-panel .section0,
+#write .md-diagram-panel .section2 { fill: rgba(255,255,255,0.04); }
+#write .md-diagram-panel .section1,
+#write .md-diagram-panel .section3 { fill: rgba(255,255,255,0.02); }
+#write .md-diagram-panel .task { fill: #555; stroke: #777; }
+#write .md-diagram-panel .taskText { fill: #fff; }
+#write .md-diagram-panel .pieTitleText { fill: #CCC; }
+#write .md-diagram-panel text { fill: #CCC; }

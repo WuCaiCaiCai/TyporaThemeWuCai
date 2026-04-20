@@ -1,0 +1,34 @@
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Editors / IDE
+.vscode/
+.idea/
+*.suo
+*.user
+*.userossc
+*.swp
+*.swo
+
+# Local agent / workspace metadata
+.claude/
+.codex/
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+*.bak
+*.orig
+*.rej
+
+# Common build/cache outputs
+dist/
+build/
+coverage/
+node_modules/
+__pycache__/
+*.py[cod]

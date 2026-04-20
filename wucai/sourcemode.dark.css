@@ -1,0 +1,37 @@
+/* WuCai Dark - Source Code Mode (Gray Palette) */
+
+.typora-sourceview-on #toggle-sourceview-btn { color: #AAA; }
+
+#typora-source { background: #1D232B; color: #DDE4ED; }
+#typora-source .CodeMirror { background: #1D232B; color: #DDE4ED; }
+#typora-source .CodeMirror-gutters { background: #1D232B; border-right: 1px solid transparent; }
+#typora-source .CodeMirror-linenumber { color: #78879A; }
+#typora-source .CodeMirror-cursor { border-left: 2px solid #F0F0F0 !important; }
+#typora-source .CodeMirror-selected,
+#typora-source .CodeMirror-selectedtext { background: rgba(144,160,179,0.2) !important; }
+#typora-source .CodeMirror-activeline-background { background: rgba(144,160,179,0.08); }
+
+#typora-source .cm-header  { color: #EEF3F8; font-weight: bold; }
+#typora-source .cm-strong  { color: #F2F6FB; font-weight: bold; }
+#typora-source .cm-em      { color: #C6D1DD; font-style: italic; }
+#typora-source .cm-link    { color: #B8C5D3; text-decoration: underline; }
+#typora-source .cm-url     { color: #9EC2B9; }
+#typora-source .cm-string  { color: #AAC4A0; }
+#typora-source .cm-comment { color: #8794A6; }
+#typora-source .cm-tag     { color: #D89B9B; }
+#typora-source .cm-attribute { color: #C5BAD2; }
+#typora-source .cm-quote   { color: #AAC4A0; font-style: italic; }
+#typora-source .cm-hr      { color: #758395; }
+#typora-source .cm-keyword { color: #A7BCD7; }
+#typora-source .cm-formatting { color: #7E8EA0; }
+#typora-source .cm-atom,
+#typora-source .cm-number { color: #CDB08A; }
+#typora-source .cm-def { color: #B7CBE3; }
+#typora-source .cm-variable-2 { color: #AFC1D8; }
+#typora-source .cm-variable-3,
+#typora-source .cm-type { color: #9FC0AC; }
+
+#typora-source ::-webkit-scrollbar       { width: 5px; height: 5px; }
+#typora-source ::-webkit-scrollbar-track { background: transparent; }
+#typora-source ::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.08); border-radius: 3px; }
+#typora-source ::-webkit-scrollbar-thumb:hover { background: rgba(255,255,255,0.15); }
