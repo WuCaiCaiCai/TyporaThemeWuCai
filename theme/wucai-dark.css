@@ -145,35 +145,15 @@ h1 {
   margin: 0.4em 0 1.15em;
   padding-bottom: 0.55em;
   border-bottom: 1px solid var(--line-color);
-  position: relative;
-}
-h1::after {
-  content: "";
-  display: block;
-  width: 72px;
-  height: 2px;
-  margin-top: 0.5em;
-  background: linear-gradient(90deg, rgba(186,197,211,0.56), rgba(186,197,211,0));
 }
 
 h2 {
   font-size: 1.45em;
   letter-spacing: 0.02em;
   margin: 2.25em 0 0.85em;
-  padding: 0 0 0.34em 16px;
+  padding: 0 0 0.34em;
   border-left: none;
   border-bottom: 1px solid var(--soft-line-color);
-  position: relative;
-}
-h2::before {
-  content: "";
-  position: absolute;
-  left: 0;
-  top: 0.72em;
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: rgba(186,197,211,0.5);
 }
 
 h3 {
@@ -253,7 +233,6 @@ h6 {
   color: var(--accent-color);
   text-decoration: none;
   border-bottom: 1px solid rgba(186,197,211,0.5);
-  transition: 0.15s;
 }
 #write a:hover {
   color: #E2EBF5;
@@ -272,17 +251,8 @@ h6 {
   color: #C4CFDC;
   font-size: 0.95em;
   line-height: 1.9;
-  position: relative;
 }
 #write blockquote p { margin: 0.3em 0; }
-#write blockquote::before {
-  content: "“";
-  position: absolute;
-  left: 8px;
-  top: 2px;
-  font-size: 1.28em;
-  color: rgba(186,197,211,0.5);
-}
 
 /* ===== Lists ===== */
 
@@ -306,7 +276,6 @@ h6 {
   vertical-align: middle;
   position: relative; top: -1px;
   cursor: pointer;
-  transition: 0.15s;
 }
 #write .md-task-list-item > input:checked {
   background: #AAA; border-color: #AAA;
@@ -369,18 +338,6 @@ h6 {
   border-top: 1px solid var(--line-color);
   margin: 2.5em auto;
   max-width: 260px;
-  position: relative;
-}
-#write hr::after {
-  content: "◆";
-  position: absolute;
-  left: 50%;
-  top: -0.66em;
-  transform: translateX(-50%);
-  font-size: 0.58em;
-  color: rgba(186,197,211,0.5);
-  background: var(--bg-color);
-  padding: 0 8px;
 }
 
 /* ===== Image ===== */
@@ -488,7 +445,7 @@ header, .context-menu, .megamenu-content, footer { font-family: var(--font-ui); 
 .modal-footer .btn-primary { background: var(--primary-color); border-color: var(--primary-color); color: #111821; border-radius: 3px; }
 .modal-footer .btn-primary:hover { background: #BEC8D4; }
 .modal-backdrop { background: rgba(0,0,0,0.6); }
-.modal-backdrop.in { opacity: 1; backdrop-filter: blur(1px); }
+.modal-backdrop.in { opacity: 1; }
 
 /* ===== Preferences ===== */
 

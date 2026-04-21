@@ -141,35 +141,15 @@ h1 {
   margin: 0.4em 0 1.15em;
   padding-bottom: 0.55em;
   border-bottom: 1px solid var(--line-color);
-  position: relative;
-}
-h1::after {
-  content: "";
-  display: block;
-  width: 72px;
-  height: 2px;
-  margin-top: 0.5em;
-  background: linear-gradient(90deg, rgba(104,117,135,0.62), rgba(104,117,135,0));
 }
 
 h2 {
   font-size: 1.45em;
   letter-spacing: 0.02em;
   margin: 2.25em 0 0.85em;
-  padding: 0 0 0.34em 16px;
+  padding: 0 0 0.34em;
   border-left: none;
   border-bottom: 1px solid var(--soft-line-color);
-  position: relative;
-}
-h2::before {
-  content: "";
-  position: absolute;
-  left: 0;
-  top: 0.72em;
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: rgba(104,117,135,0.55);
 }
 
 h3 {
@@ -249,7 +229,6 @@ h6 {
   color: var(--accent-color);
   text-decoration: none;
   border-bottom: 1px solid rgba(104,117,135,0.5);
-  transition: 0.15s;
 }
 #write a:hover {
   color: #4F5B6B;
@@ -268,17 +247,8 @@ h6 {
   color: #44505E;
   font-size: 0.95em;
   line-height: 1.9;
-  position: relative;
 }
 #write blockquote p { margin: 0.3em 0; }
-#write blockquote::before {
-  content: "“";
-  position: absolute;
-  left: 8px;
-  top: 2px;
-  font-size: 1.28em;
-  color: rgba(104,117,135,0.52);
-}
 
 /* ===== Lists ===== */
 
@@ -302,7 +272,6 @@ h6 {
   vertical-align: middle;
   position: relative; top: -1px;
   cursor: pointer;
-  transition: 0.15s;
 }
 #write .md-task-list-item > input:checked {
   background: #555; border-color: #555;
@@ -395,18 +364,6 @@ h6 {
   border-top: 1px solid var(--line-color);
   margin: 2.5em auto;
   max-width: 260px;
-  position: relative;
-}
-#write hr::after {
-  content: "◆";
-  position: absolute;
-  left: 50%;
-  top: -0.66em;
-  transform: translateX(-50%);
-  font-size: 0.58em;
-  color: rgba(104,117,135,0.5);
-  background: var(--bg-color);
-  padding: 0 8px;
 }
 
 /* ===== Image ===== */
